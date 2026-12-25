@@ -20,7 +20,7 @@ jobs:
       - name: Extract application
         run: |
           mkdir -p extracted site
-          unzip -o Zahra_iPhone_v08.zip -d extracted
+          unzip -o Zahra_iPhone_v09.zip -d extracted
           INDEX=$(find extracted -type f -name index.html -print -quit)
           test -n "$INDEX"
           cp -a "$(dirname "$INDEX")/." site/
